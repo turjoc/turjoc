@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+<title id="title">Tushon Chokroborty Turjo — Product Designer</title>
+<desc id="desc">A dark editorial banner with a mint accent and an abstract modular design grid.</desc>
+<rect width="1200" height="320" rx="20" fill="#142023"/>
+<path d="M0 48H1200M0 272H1200" stroke="#2C4241" stroke-width="1"/>
+<rect x="64" y="78" width="7" height="7" rx="2" fill="#9DE5C1"/>
+<text x="86" y="86" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="3" fill="#9DE5C1">DESIGN • BUILD • REFINE</text>
+<text x="64" y="151" font-family="Arial,sans-serif" font-size="46" font-weight="700" fill="#F7F9F5">Tushon Chokroborty Turjo</text>
+<text x="64" y="195" font-family="Arial,sans-serif" font-size="23" fill="#BBD2CD">UI/UX &amp; Product Designer</text>
+<text x="64" y="239" font-family="Arial,sans-serif" font-size="15" fill="#E0E8E2" letter-spacing="1">FOUNDER &amp; CEO, TORI STUDIO  /  BANGLADESH</text>
+<g transform="translate(933 68)" fill="none">
+  <rect width="184" height="184" rx="20" stroke="#496B64"/>
+  <path d="M46 0V184M92 0V184M138 0V184M0 46H184M0 92H184M0 138H184" stroke="#2C4241"/>
+  <rect x="11" y="11" width="70" height="70" rx="11" fill="#9DE5C1"/>
+  <rect x="103" y="11" width="70" height="70" rx="35" stroke="#9DE5C1" stroke-width="2"/>
+  <rect x="11" y="103" width="70" height="70" rx="12" stroke="#9DE5C1" stroke-width="2"/>
+  <path d="M103 173V103L173 173Z" fill="#9DE5C1"/>
+</g>
+</svg>
